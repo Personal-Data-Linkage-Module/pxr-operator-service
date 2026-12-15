@@ -259,19 +259,19 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2025-01-27 23:59:59.000',
+                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
-                    '123a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 3, '2025-01-27 23:59:59.000',
+                    '123a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 3, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
-                    '567a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 2, '2025-01-27 23:59:59.000',
+                    '567a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 2, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
-                    '789a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 4, '2025-01-27 23:59:59.000',
+                    '789a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 4, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
@@ -540,19 +540,19 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2025-01-27 23:59:59.000',
+                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
-                    '123a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 3, '2025-01-27 23:59:59.000',
+                    '123a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 3, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
-                    '567a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 2, '2025-01-27 23:59:59.000',
+                    '567a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 2, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
-                    '789a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 4, '2025-01-27 23:59:59.000',
+                    '789a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 4, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);

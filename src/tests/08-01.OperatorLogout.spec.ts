@@ -79,7 +79,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2025-01-27 23:59:59.000',
+                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
@@ -119,7 +119,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '123a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 2, '2025-01-27 23:59:59.000',
+                    '123a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 2, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
@@ -193,7 +193,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e12', 3, '2025-01-27 23:59:59.000',
+                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e12', 3, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
@@ -233,7 +233,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    'c17aeeafd492c5da95ed52ced225b2deae274aa09a19634b8d2171e6065bb9db', 4, '2025-01-27 23:59:59.000',
+                    'c17aeeafd492c5da95ed52ced225b2deae274aa09a19634b8d2171e6065bb9db', 4, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
@@ -262,7 +262,7 @@ describe('operator API', () => {
             )
             VALUES
             (
-                '1512299e08c3084aeb7dfbb3d76724e4ecaf546e87dc8c3cca79de28d3cefc2b', 3, '2025-01-27 23:59:59.000',
+                '1512299e08c3084aeb7dfbb3d76724e4ecaf546e87dc8c3cca79de28d3cefc2b', 3, '2099-01-27 23:59:59.000',
                 false, 'test_user', NOW(), 'test_user', NOW()
             );
             `);
@@ -332,7 +332,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '12345cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 4, '2025-01-27 23:59:59.000',
+                    '12345cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 4, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
@@ -373,7 +373,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8', 1, '2025-01-27 23:59:59.000',
+                    '5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8', 1, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);

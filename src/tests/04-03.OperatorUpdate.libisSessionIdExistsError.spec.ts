@@ -85,7 +85,7 @@ describe('operator API', () => {
                 )
                 VALUES
                 (
-                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e00', 2, '2025-01-27 13:45:57.641',
+                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e00', 2, '2099-01-27 13:45:57.641',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);

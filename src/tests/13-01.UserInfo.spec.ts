@@ -3081,7 +3081,7 @@ describe('User Info API', () => {
                 )
                 VALUES
                 (
-                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2025-01-27 23:59:59.000',
+                    '437a5cbc10da802a887f5e057c88fdc64a927332871ad2a987dfcb7d224e7e11', 1, '2099-01-27 23:59:59.000',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
             `);
